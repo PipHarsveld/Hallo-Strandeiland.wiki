@@ -1,4 +1,4 @@
-# Welcome to the Hallo-Strandeiland wiki!
+# Welkom bij de Hallo-Strandeiland wiki!
 
 Wij zijn Pip Harsveld en Ine van den Hoven en wij gaan een extra functionaliteit maken voor https://hallostrandeiland.nl/. 
 
