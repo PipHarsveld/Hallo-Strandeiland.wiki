@@ -21,6 +21,8 @@ De gitmoji's die wij gaan gebruiken en wat deze betekenen kun je hieronder lezen
 
 ⚡ Performance verbeteren
 
+✅ Toevoegen, updaten of testen geslaagd
+
 🚀 Deploy website
 
 ### Code:
