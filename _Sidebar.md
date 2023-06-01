@@ -1,6 +1,6 @@
 ## Algemeen
-* [Planning](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Planning)
 * [Debrief](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Debrief)
+* [Planning](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Planning)
 
 ## Concept
 * [Schetsen](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Schetsen)
