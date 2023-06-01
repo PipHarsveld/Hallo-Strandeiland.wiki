@@ -9,4 +9,4 @@
 
 ## Configuration
 * [Code standards](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Code-Standards)
-* [Git strategy](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Testen)
+* [Git strategy](https://github.com/PipHarsveld/Hallo-Strandeiland/wiki/Git-strategy)
