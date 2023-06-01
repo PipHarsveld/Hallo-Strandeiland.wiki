@@ -1,4 +1,4 @@
-Om onze code overzichtelijk, leesbaar en overdraagbaar te maken hebben we de volgende code conventions opgesteld:
+Om onze code overzichtelijk, leesbaar en overdraagbaar te maken hebben we de volgende code standards opgesteld:
 
 **Html**
 
