@@ -11,63 +11,63 @@ De gitmoji's die wij gaan gebruiken en wat deze betekenen kun je hieronder lezen
 
 ### Project:
 
-🎉 Er is een nieuw project gestart
+🎉 - `:tada:` - Er is een nieuw project gestart
 
-🚚 Verplaatsen van bestanden
+🚚 - `:truck:` - Verplaatsen van bestanden
 
-✏️ Fixen van typos
+✏️ - `:pencil2:` - Fixen van typos
 
-📝 Toevoegen of updaten van documentatie
+📝 - `:memo:` - Toevoegen of updaten van documentatie
 
-⚡ Performance verbeteren
+⚡ - `:zap:` - Performance verbeteren
 
-✅ Toevoegen, updaten of testen geslaagd
+✅ - `:white_check_mark:` - Toevoegen, updaten of testen geslaagd
 
-🚀 Deploy website
+🚀 - `:rocket:` - Deploy website
 
 ### Code:
 
-💡 Toevoegen of updaten van comments
+💡 - `:bulb:` - Toevoegen of updaten van comments
 
-♿ Verbeteren van accessibility 
+♿ - `:wheelchair:` - Verbeteren van accessibility 
 
-♻️ Refactor code
+♻️ - `:recycle:` - Refactor code
 
-🚧 Work in progress
+🚧 - `:construction:` - Work in progress
 
-✨ Introductie nieuwe feature
+✨ - `:sparkles:` - Introductie nieuwe feature
 
-🐛 Fixed een bug
+🐛 - `:bug:` - Fixed een bug
 
-🔥 Code of bestanden verwijderd
+🔥 - `:fire:` - Code of bestanden verwijderd
 
-🎨 Verbeteren van structuur/format van de code
+🎨 - `:art:` - Verbeteren van structuur/format van de code
 
 ### Styling:
 
-💄 Toevoegen of verbeteren van UI en style files
+💄 - `:lipstick:` - Toevoegen of verbeteren van UI en style files
 
-📱 Werken aan responsive design
+📱 - `:iphone:` - Werken aan responsive design
 
 ### Node.js:
 
-📦 Toevoegen of updaten van packages
+📦 - `:package:` - Toevoegen of updaten van packages
 
-➕ Dependency toevoegen
+➕ - `:heavy_plus_sign:` - Dependency toevoegen
 
-➖ Dependency verwijderen
+➖ - `:heavy_minus_sign:` - Dependency verwijderen
 
 ### Git:
 
-🙈 Iets toevoegen of updaten aan .gitignore bestand
+🙈 - `:see_no_evil:` - Iets toevoegen of updaten aan .gitignore bestand
 
-🔀 Mergen van branches
+🔀 - `:twisted_rightwards_arrows:` - Mergen van branches
 
 ### Console.logs:
 
-🔊 Console.logs toegevoegd of geüpdatet 
+🔊 - `:sound:` - Console.logs toegevoegd of geüpdatet 
 
-🔇 Console.logs verwijderd
+🔇 - `:mute:` - Console.logs verwijderd
 
 ## Branching strategy
 Dan is het ook handig om wat afspraken over de branch namen te maken die we gaan gebruiken, zodat we niet allemaal random namen in ons project hebben. Daarom willen we voor het maken van de verschillende ideeën en uiteindelijk voor de verschillende features branches aanmaken. Dit gaan we als volgt doen.
