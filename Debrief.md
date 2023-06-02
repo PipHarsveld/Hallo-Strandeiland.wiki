@@ -1,6 +1,8 @@
 ### Contactgegevens
 **CrossmarX**
 
+Datum: 30-05-2023
+
 Opdrachtgever: Michel Vogler
 
 Tel: +31654771927
@@ -10,7 +12,7 @@ Datum aanvraag: 30-05-2023
 Datum oplevering: 29-06-2023
 
 ### Achtergrondinformatie
-De opdrachtgever is Michel Vogler van CrossmarX. Michel is sinds 2009 bewoner van IJburg en is oprichter van CrossmarX. Voor IJburg heeft hij het platform halloijburg.nl opgericht, omdat hij merkte dat IJburg verdeeld was in de rijkere en de wat armere groep. Om deze kloof op te lossen en de middenklasse ook meer te betrekken bij de ontwikkelingen in de wijk heeft hij dit initiatief genomen.
+De opdrachtgever is Michel Vogler van CrossmarX. Michel is sinds 2009 bewoner van IJburg en is oprichter van CrossmarX. Voor IJburg heeft hij het platform halloijburg.nl opgericht, omdat hij merkte dat de samenwerking tussen gemeente en bewoners op veel punten verbeterd kan worden, en heeft daarom zichzelf de opdracht gegeven om met behulp van digitale platforms te laten zien hoe het beter kan.
 
 CrossmarX is een Amsterdams softwarebedrijf dat als missie heeft om automatiseringsprocessen eenvoudiger te maken, vooral voor de sectoren zorg, cultuur, onderwijs, en non-profit dienstverlening. 
 
@@ -19,13 +21,13 @@ Het CrossmarX application platform maakt gebruik van een "low code approach" en 
 Vanwege de flexibiliteit, snelheid, ontwikkelkracht en stabiliteit heeft CrossmarX drie keer op rij de Rapid Application Development Race gewonnen, namelijk in 2006, 2007 en 2008. Het drie keer winnen van de RAD Race is nog niet eerder gebeurd en heeft er ook voor gezorgd dat CrossmarX een stabiele marktpositie heeft kunnen behalen. 
 
 ### Opdrachtomschrijving
-CrossmarX wil graag een functionaliteit waar toekomstige bewoners tips en wensen voor de nieuwe wijk Strandeiland toe kunnen voegen aan de al bestaande website https://hallostrandeiland.nl/, om de communicatie tussen de gemeente Amsterdam en de toekomstige bewoners van Strandeiland te verbeteren. Deze ideeën, tips en wensen moeten aan een thema gekoppeld kunnen worden, zodat er gefilterd kan worden. Andere gebruikers moeten ook op de verschillende voorstellen kunnen reageren, zodat er discussies kunnen ontstaan over de verschillende wensen.
+Het participatieteam wil graag een functionaliteit waar toekomstige bewoners tips en wensen voor de nieuwe wijk Strandeiland toe kunnen voegen aan de al bestaande website https://hallostrandeiland.nl/, om de communicatie tussen de gemeente Amsterdam en de toekomstige bewoners van Strandeiland te verbeteren. Deze ideeën, tips en wensen moeten aan een thema gekoppeld kunnen worden, zodat er gefilterd kan worden. Andere gebruikers moeten ook op de verschillende voorstellen kunnen reageren, zodat er discussies kunnen ontstaan over de verschillende wensen.
 
 ### Aanleiding
-Strandeiland wordt het op een na laatste nieuwe wijk van IJburg. Vanaf 2025 gaan ze beginnen met het bouwen van de 8000 woningen. Sinds 2018 zijn ze al bezig met het maken van het eiland. Op het moment ligt het eiland er en moeten ze wachten tot het zand is ingezakt. De gemeente Amsterdam wil dit eiland samen met de toekomstige bewoners en buurtbewoners van IJburg gaan maken. Daarom moet er een nieuwe functionaliteit komen op hallostrandeiland.nl waar mensen hun ideeën, tips en wensen kwijt kunnen, om zo van Strandeiland een leuke woon-, werk- en recreatiewijk te maken.
+Strandeiland wordt het op een na laatste nieuwe wijk van IJburg. Vanaf 2025 gaan ze beginnen met het bouwen van de 8000 woningen. Sinds 2018 zijn ze al bezig met het maken van het eiland. Op het moment ligt het eiland er en moeten ze wachten tot het zand is ingezakt. De gemeente Amsterdam wil dit eiland samen met de toekomstige bewoners en buurtbewoners van IJburg gaan maken. Daarom moet er een nieuwe functionaliteit komen op hallostrandeiland.nl waar mensen hun ideeën, tips en wensen kwijt kunnen, om zo van Strandeiland een leuke woon-, werk- en recreatiewijk te maken. 
 
 ### Doelstelling
-Het doel van CrossmarX is om de huidige bewoners van IJburg en de toekomstige bewoners van de nieuwe wijk van IJburg, Strandeiland en de gemeente Amsterdam samen te brengen. Met dit doel willen ze ervoor zorgen dat de nieuwe wijk Strandeiland een fijn woon, werk en recreatie eiland wordt.
+Het doel van het participatieteam is om de huidige bewoners van IJburg en de toekomstige bewoners van de nieuwe wijk van IJburg, Strandeiland en de gemeente Amsterdam samen te brengen. Met dit doel willen ze ervoor zorgen dat de nieuwe wijk Strandeiland een fijn woon, werk en recreatie eiland wordt.
 
 ### Oplevering
 Op 29 juni gaan wij naar het kantoor van CrossmarX en zullen wij de nieuwe wensen-functionaliteit opleveren en presenteren voor de website hallostrandeiland.nl. Deze functionaliteit gaan we bouwen met HTML, CSS en JavaScript wat tot een klikbaar prototype zal gaan leiden. De wensen-functionaliteit houdt in dat gebruikers een voorstel kunnen doen voor de toekomstige inrichting van Strandeiland, waar andere toekomstige bewoners en de projectmanager van de gemeente op kunnen reageren. Het is belangrijk dat de ideeënbus overzichtelijk en gestructureerd wordt door alle wensen in te delen in thema’s. Ook moet er een oplossing komen zodat dubbele wensen voorkomen worden.
@@ -43,17 +45,18 @@ De aankomende vijf weken gaan wij voor de opdrachtgever werken aan een klikbaar 
 - De functionaliteit moet niet op de gemeente gericht worden.
 
 **Waar moet het project aan voldoen:**
-- Gebruikers moeten met de functionaliteit nieuwe ideeën, wensen of tips kunnen toevoegen aan de website.
+- Gebruikers moeten met de functionaliteit nieuwe ideeën, wensen of tips kunnen toevoegen aan de website. Bij elk idee moet de gebruiker een titel, afbeelding, categorie en omschrijving kunnen toevoegen.
 - Gebruikers moeten deze nieuwe ideeën, wensen of tips aan een thema kunnen koppelen.
 - Gebruikers moeten op elkaars ideeën, wensen of tips kunnen reageren.
 - Het ontwerp moet voldoen aan het brandbook gemaakt door de gemeente Amsterdam.
 - De functionaliteit moet de samenwerking tussen alle betrokken partijen bevorderen. 
 - De functionaliteit moet het samenkomen van verschillende bevolkingsgroepen bevorderen.
 - De functionaliteit moet voorkomen dat meerdere mensen hetzelfde idee/wens/tip insturen.
+- De website moet responsive gemaakt worden, zodat hij ook op tablet en mobiel gebruikt kan worden.
 - De website moet live staan, zodat de opdrachtgever deze kan testen en bekijken.
 
 **Wat hebben wij nodig om te kunnen starten:**
-- We hebben toegang tot de API nodig.
+- We maken zelf een API. De data/content zullen wij in een database zetten met Supabase en hieruit ophalen.
 - We het brandbook gemaakt door de gemeente Amsterdam nodig
 
 **De systemen, technieken en expertises die wij nodig zijn:**
@@ -71,8 +74,8 @@ Elke week een afspraak gemaakt met de opdrachtgever om onze nieuwe iteratie te p
 | Data | Planning |
 | ----------- | ----------- |
 | Week 1: 30-05 tot 02-06 | Dinsdag: Kickoff en briefing met opdrachtgever </br> Vrijdag: Om 13:00 iteratie 1 presenteren aan opdrachtgever |
-| Week 2: 05-06 tot 09-06| Vrijdag: Iteratie 2 presenteren aan opdrachtgever |
-| Week 3: 12-06 tot 16-06 | Vrijdag: Iteratie 3 presenteren aan opdrachtgever |
+| Week 2: 05-06 tot 09-06| Vrijdag: Iteratie 2 presenteren aan opdrachtgever - 10:00 online |
+| Week 3: 12-06 tot 16-06 | Donderdag: Iteratie 3 presenteren aan opdrachtgever - 10:00 |
 | Week 4: 19-06 tot 23-06 | Vrijdag: Iteratie 4 presenteren aan opdrachtgever |
 | Week 5: 06-06 tot 30-06 | Donderdag: Final prototype presenteren aan opdrachtgever |
 
