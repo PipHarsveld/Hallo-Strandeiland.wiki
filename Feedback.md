@@ -32,3 +32,42 @@ Voor dit gesprek hebben wij twee verschillende ontwerpen laten zien en daar hebb
 - Duidelijk maken dat reacties van organisatie van een professional is.
 - Bij delen neerzetten als iemand van organisatie is.
 - Fijn dat je bij trekkers meteen kan zien wie het is.
+
+## Feedback gesprek 9 juni 2023
+
+De volgende punten hebben wij als feedback gekregen:
+
+- Op detailpagina is het prima dat de delers zijn ingeklapt, maar het is misschien wel een goed idee om de laatste 10 delers bijvoorbeeld te laten zien en de rest in te klappen. Zo zie je nog wel een aantal mensen.
+- Een probleem waar ze al 10 aar mee struggelen: er is nu een standaard opbouw van paginas waarbij de content links staat en gerelateerd netwerk staat rechts. Omdat het user generated content is ontstaat hier soms onbalans waarbij aan de ene kant vaal meer info staat dan aan de andere kant.
+- Nu niet zo'n fan van het formulier, de afbeelding trekt te veel aandacht. Misschien de afbeelding over de hele achtergrond en dan het formulier daarop met witte achtergrond? (denk zelf dat dat ook te druk wordt). Anders centreren zonder verdere opvulling.
+- De button check of wens bestaat brengt je nu naar de pagina met wensen, voor sommige gebruikers is het niet duidelijk dat je dan weer terug kan om verder te gaan met je wens. Mogelijk openen in een nieuw tabblad maar ook dat kan onduidelijk zijn? Beste optie is waarschijnlijk een popup/layover met het wensenoverzicht en zoekbalk te tonen, zodat het niet voelt als onderbreking van waar je mee bezig bent.
+- Nadenken over hoe we de filters gaan tonen op de wensenpagina. Is lastig aangezien we er iets van 12 hebben maar liever niet verstoppen onder filter functie omdat gebruiker dan meer moet klikken. Mogelijk de themas met de meeste wensen tonen en de overige themas wel onder een filter button?
+- Is het bij het formulier ook mogelijk om meerdere afbeeldingen toe te voegen? En na het indienen van een wens moet je het nog kunnen bewerken. Hoe gaan we dat doen?
+- Term wens is wel het beste om te houden
+- Alle pagina's moeten de lichtgrijze achtergrond houden, dit voor consistentie en dan springt de vlakken met witte achtergrond er meer uit.
+- Is er een logica voor bij de wenspagina dat de button met steunen vooraan staat, moet ambassadeur dan niet als eerste button? Zou ook kunnen dat de drempel dan te hoog is? Even over na denken.
+- Recap van vorige week in presentatie is handig om weer even in te komen
+- Mailtje krijgen als er gereageerd wordt op een wens die je deelt? Wel toestemming voor nodig
+- Doelgroep is heel breed dus hou ook rekening met bijvoorbeeld ouderen die niet heel technisch zijn
+
+## Feedback gesprek 15 juni 2023
+
+- Afbeelding altijd vier staat tot drie, kijken hoe we de afbeeldingen moeten weergeven
+- Wat als er meer opties voor zoeken worden toegevoegd aan de website, hoe komt dat eruit te zien
+- Hoe komt het filteren eruit te zien, zijn er andere opties?
+- Kijken of css filteren ook kan op als je er 40 ziet 
+- Tekst button formulier aanpassen iets van opslaan inplaats van delen, nu twee keer delen achter elkaar op overzicht en dan in het formulier
+
+## Feedback gesprek 23 juni 2023
+
+- Filter in de war ziet te veel kleur misleiding van de randje -> zwart randje eerst en dan wanneer je er op klikt wel vullen met kleur.
+- Zorgen dat tekst goed aansluit op overzicht pagina.
+- Afbeeldingen 4 staat tot 3 verhouding hoe bruikbaar is het? Foto's snijden of niet laten kroppen.
+- Formulier Er is meer ruimte in het input veld dan dat je mag typen
+- Grenzen van aantal karakters aanpassen min 10 en max zoveel karakters
+- Vermelden aantal karakters gebruikt mag worden
+- Beschrijf je wens zo pakkend mogelijk inplaats van informatie
+- Opties tonen dat wat als meer afbeeldingen worden geüpload alsjeblieft weg -> gebiedenderwijs
+- Bij detail page als wens is gepubliceerd een melding plaatsen van bedankt voor het plaatsen 
+- Wensen met meer thema's laten zien
+- Laten zien wat het meest wordt gepost 
