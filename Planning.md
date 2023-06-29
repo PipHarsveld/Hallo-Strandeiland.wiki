@@ -1,1 +1,1 @@
-Hier komt onze sprintplanning
+Kijk voor onze planning op ons [projectbord](https://github.com/users/PipHarsveld/projects/1/views/1). Hier kun je vinden wat wij per week hebben gedaan.
