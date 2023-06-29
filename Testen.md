@@ -1,13 +1,37 @@
 Om te zorgen dat onze website zo toegankelijk mogelijk is hebben we vier verschillende testjes gedaan. Zo heeft Ine het kleurencontrast op de website en toetsenbord toegankelijkheid (tabben) gecontroleerd en heeft Pip met een screenreader de website doorlopen en een lighthouse controle gedaan. Hieronder zie je per test onze resultaten en verbeteringen.
 
 ## Contrast controleren
+Doormiddel van een extensie heb ik het contrast per pagina gecheckt, daar kwamen de volgende punten uit:
 
+**Formulier pagina:**
 
+* De kleuren blauw op wit - button dialog
+* De kleuren wit op blauw - wens aanmaken button
+* Grijze tekst moet donkerder #595959 - tekst onder labels
+
+**Overzicht pagina:**
+
+* Filterbar alles wat grijs is moet donkerder
+* Button deel een wens wit op blauw
+* Cijfers hoeveel steunners, helpers en trekkers
+
+**Detail pagina wens:**
+
+* De extra tekst onder de personen, zoals ondernemer
+* De buttons wit op blauw
+
+Op de **detail pagina** van een persoon was het contrast helemaal goed.
+
+Deze punten heb ik allemaal opgelost behalve de buttons met de kleur blauw op wit en wit op blauw. De tekst kan wel zwart, maar dat ziet er helaas niet echt mooi uit. Daarom heb ik het voor nu zo gelaten dan kan de opdrachtgever zelf kiezen wat hij liever heeft.
 
 ## Toetsenbord toegankelijkheid
 
+Ik ben met tab door de gehele website gegaan en hier zag ik een aantal punten uit:
 
+* De wishcards kregen geen outline wanneer deze gefocust waren
+* Je tabt uit de dialog
 
+Het punt dat er geen outline op de wishcards kwam is opgelost. Om er voor te zorgen dat je in de dialog blijft wanneer je tabt, kunnen we helaas niet meer oplossen, omdat er geen tijd meer voor is.
 
 ## Screenreader test
 Er kwamen een aantal interessante punten uit deze test die ik meteen heb aangepast:
